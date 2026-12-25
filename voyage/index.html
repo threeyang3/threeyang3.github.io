@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050c18">
+<meta name="description" content="言照的读书、观影、思考与创作。沿着一只纸船，翻开这些年写下的字。">
+<meta name="robots" content="noindex,nofollow">
+<title>言照，未完待续</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23071625'/%3E%3Cpath d='M4 18L19 22L36 16L26 29L15 29Z M11 18L20 8L29 17L19 20Z' fill='%23f2d5a2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<svg aria-hidden="true" class="glyphs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="boat" viewBox="0 0 52 39"><g fill="none" stroke="currentColor" stroke-width="1.48" stroke-linejoin="round" stroke-linecap="round"><path d="M2 15.8 24 22 50 13.5 35.4 30.5 16.3 30.5Z"/><path d="M9.7 17.8 24.3 3.3 39.9 16.7M24.3 3.3 24.1 21.8 16.3 30.5M24 22 35.4 30.5M20.1 35.1H31.8"/></g></symbol>
+<symbol id="out" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4H16V15"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13.5 4.5 21 12 13.5 19.5"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5V19 M16 5V19" stroke-width="2.4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4 19 12 7 20Z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<div class="space" aria-hidden="true"><canvas id="sky"></canvas><canvas id="scene"></canvas></div>
+<header class="mast">
+<a class="brand" href="#start" aria-label="言照，返回序章"><svg><use href="#boat"/></svg><span>YANZHAO</span></a>
+<nav aria-label="章节">
+<a href="#start" aria-current="location">序章</a>
+<a href="#library">书影</a>
+<a href="#thoughts">思绪</a>
+<a href="#years">年轮</a>
+<a href="#works">作品</a>
+</nav>
+<a class="blog lake-return" href="/#latest" target="_top"><svg aria-hidden="true"><use href="#arrow"/></svg>回到文章</a>
+</header>
+<main>
+<div class="track" id="start"><span id="book" aria-hidden="true"></span><section class="act opening" aria-label="序章">
+<div class="signature">
+<h1><span class="name">言照<span class="seal" aria-hidden="true">言<br>照</span></span><span class="subtitle"><i></i>未完待续<i></i></span></h1>
+<p>我曾经这样想过。</p>
+</div>
+<button id="drift" aria-label="拾取纸船，随机读一句"><span>拾一页旧文</span></button>
+<a class="descend" href="#library"><span>向下探索</span><svg viewBox="0 0 24 18"><path d="m2 3 10 8 10-8"/></svg></a>
+</section></div>
+<div class="track" id="library"><section class="act spread" aria-labelledby="read-title">
+<div class="intro">
+<p class="number">01 <i></i> 书影 <span class="directory"><a href="/books/" target="_blank" rel="noopener">书架 <svg aria-hidden="true"><use href="#out"/></svg></a><a href="/movies/" target="_blank" rel="noopener">影单 <svg aria-hidden="true"><use href="#out"/></svg></a></span></p>
+<h2 id="read-title">我读过的世界</h2>
+<div class="leaf" id="book-leaf" aria-live="polite"></div>
+<div class="pager" id="book-pager"></div>
+</div>
+<div class="atlas" role="group" aria-label="选择一颗星，读一段书影笔记"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" id="lines"></svg></div>
+<a class="descend onward" href="#thoughts" aria-label="继续读思绪"><span>思绪</span><svg viewBox="0 0 24 18"><path d="m2 3 10 8 10-8"/></svg></a>
+</section></div>
+<div class="track" id="thoughts"><section class="act spread" aria-labelledby="thought-title">
+<div class="intro">
+<p class="number">02 <i></i> 思绪</p>
+<h2 id="thought-title">我反复想起的事</h2>
+<div class="themes" role="group" aria-label="阅读主题"></div>
+</div>
+<div class="orbit"><div class="leaf" id="theme-leaf" aria-live="polite"></div></div>
+<a class="descend onward" href="#years" aria-label="继续读年轮"><span>年轮</span><svg viewBox="0 0 24 18"><path d="m2 3 10 8 10-8"/></svg></a>
+</section></div>
+<div class="track" id="years"><section class="act" aria-labelledby="year-title">
+<div class="timeline">
+<p class="number">03 <i></i> 年轮 <span class="directory"><a href="/archives/" target="_blank" rel="noopener">时间归档 <svg aria-hidden="true"><use href="#out"/></svg></a></span></p>
+<h2 id="year-title">沿着时间，重读自己</h2>
+<div class="leaf" id="time-leaf" aria-live="polite"></div>
+<div class="ribbon" role="group" aria-label="按博客发布日期选择文章"></div>
+<div id="time-pager" class="pager"></div>
+</div>
+<a class="descend onward" href="#works" aria-label="继续读作品"><span>作品</span><svg viewBox="0 0 24 18"><path d="m2 3 10 8 10-8"/></svg></a>
+</section></div>
+<div class="track" id="works"><section class="act spread" aria-labelledby="work-title">
+<div class="intro">
+<p class="number">04 <i></i> 作品 <span class="directory"><a href="/about/websites/" target="_blank" rel="noopener">项目与网站 <svg aria-hidden="true"><use href="#out"/></svg></a></span></p>
+<h2 id="work-title">我正在做的事</h2>
+<div class="projects" role="group" aria-label="作品列表"></div>
+</div>
+<div class="work-stage"><div id="form" aria-hidden="true"></div><div id="project-leaf" aria-live="polite"></div></div>
+<a class="descend onward" href="#again" aria-label="继续读尾声"><span>尾声</span><svg viewBox="0 0 24 18"><path d="m2 3 10 8 10-8"/></svg></a>
+</section></div>
+<div class="track" id="again"><section class="act" aria-label="尾声">
+<div class="after"><div id="last-mark" role="img" aria-label="言照"></div>
+<p>此刻的我，也只是其中一个版本。</p>
+<div class="end-links"><a href="#start">回到序章 <svg class="up"><use href="#arrow"/></svg></a><a class="lake-return" href="/#latest" target="_top"><svg aria-hidden="true"><use href="#arrow"/></svg>回到文章</a></div></div>
+</section></div>
+</main>
+<div id="leaves" aria-label="翻阅星页" role="region" inert>
+  <button type="button" class="back" aria-label="上一页"><svg><use href="#arrow"/></svg></button>
+  <div class="leaf-info"><a id="origin" target="_blank" rel="noopener"><span></span><svg><use href="#out"/></svg></a>
+    <div id="page-index" aria-label="选择书页" role="group"></div></div>
+  <button type="button" class="forward" aria-label="下一页"><svg><use href="#arrow"/></svg></button>
+</div>
+<div class="bridge" aria-hidden="true"><em></em><i></i><span></span></div>
+<div class="edge lower-left"><div class="folio"><span id="current">00</span><b><i></i></b><span>04</span></div></div>
+<div class="edge lower-right">
+<button id="tour" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>自动漫游</span></button>
+<button id="motion" aria-label="暂停动画" title="暂停动画"><svg><use href="#pause"/></svg></button>
+</div>
+<dialog id="found" aria-label="拾一页旧文">
+<button id="close" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
+<div class="found-head"><svg><use href="#boat"/></svg>拾一页旧文</div>
+<div class="leaf" id="random-leaf" aria-live="polite"></div>
+<button id="more">再拾一页 <svg><use href="#arrow"/></svg></button>
+</dialog>
+<script src="./story.js"></script>
+</body>
+</html>
